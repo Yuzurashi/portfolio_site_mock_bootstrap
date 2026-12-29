@@ -1,0 +1,383 @@
+<!-- Personal Website -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Website</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-body-secondary overflow-x-hidden">
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg bg-body-secondary py-1 shadow-sm border border-1 border-outline-success sticky-top"
+    >
+      <div class="container d-flex align-items-center my-auto">
+        <a
+          class="text-black text-decoration-none icon-link icon-link-hover link-success link-underline-success link-underline-opacity"
+          href="./index.html"
+        >
+          <img
+            src="./images/Catfish2_small.jpg"
+            alt=""
+            width="30"
+            height="30"
+            class="rounded-circle object-fit-cover me-2"
+          />
+
+          <p class="fs-6 mx-3 my-auto">Jeffrey Chong</p>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="./index.html" class="nav-link px-3">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#images" class="nav-link px-3">Images</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link px-3">Description</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero / Image Carousel -->
+    <section id="images" class="bg-dark">
+      <div class="px-md-0 px-3 mx-auto w-100">
+        <!-- Main Carousel -->
+        <div id="mainCarousel" class="carousel slide" data-bs-ride="false">
+          <div class="carousel-inner rounded">
+            <div class="carousel-item active" data-index="0">
+              <img
+                src="./images/Chinese Festival small test 14_1.png"
+                class="d-block w-100 rounded object-fit-contain"
+                style="height: 100vh"
+                alt="Render 1"
+              />
+            </div>
+
+            <div class="carousel-item" data-index="1">
+              <img
+                src="./images/Neon Alley AVA Close.png"
+                class="d-block w-100 rounded object-fit-contain"
+                style="height: 100vh"
+                alt="Render 2"
+              />
+            </div>
+
+            <div class="carousel-item" data-index="1">
+              <img
+                src="./images/Cafe BIG 2 High.png"
+                class="d-block w-100 rounded object-fit-contain"
+                style="height: 100vh"
+                alt="Render 3"
+              />
+            </div>
+
+            <div class="carousel-item" data-index="1">
+              <img
+                src="./images/Flower BIG - 02 High.png"
+                class="d-block w-100 rounded object-fit-contain"
+                style="height: 100vh"
+                alt="Render 4"
+              />
+            </div>
+
+            <div class="carousel-item" data-index="1">
+              <img
+                src="./images/Snowy Nights standard high 3 low.png"
+                class="d-block w-100 rounded object-fit-contain"
+                style="height: 100vh"
+                alt="Render 5"
+              />
+            </div>
+          </div>
+
+          <!-- Prev / Next controls -->
+          <button
+            class="carousel-control-prev h-100 bg-transparent border-0"
+            style="width: 11%"
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next h-100 bg-transparent border-0"
+            style="width: 11%"
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Thumbnails -->
+        <div
+          id="thumbStrip"
+          class="d-flex justify-content-center flex-row flex-nowrap gap-2 mt-2 overflow-auto pb-2"
+        >
+          <div
+            class="flex-shrink-0 rounded overflow-hidden border border-2 border-white"
+            style="
+              width: 18%;
+              min-width: 60px;
+              max-width: 100px;
+              cursor: pointer;
+            "
+            data-index="0"
+          >
+            <img
+              src="./images/Chinese Festival small test 14_1.png"
+              class="d-block w-100"
+              style="height: 54px; object-fit: cover"
+              alt="Thumb 1"
+            />
+          </div>
+
+          <div
+            class="flex-shrink-0 rounded overflow-hidden border border-2 border-secondary opacity-50"
+            style="
+              width: 18%;
+              min-width: 60px;
+              max-width: 100px;
+              cursor: pointer;
+            "
+            data-index="1"
+          >
+            <img
+              src="./images/Neon Alley AVA Close.png"
+              class="d-block w-100"
+              style="height: 54px; object-fit: cover"
+              alt="Thumb 1"
+            />
+          </div>
+
+          <div
+            class="flex-shrink-0 rounded overflow-hidden border border-2 border-secondary opacity-50"
+            style="
+              width: 18%;
+              min-width: 60px;
+              max-width: 100px;
+              cursor: pointer;
+            "
+            data-index="2"
+          >
+            <img
+              src="./images/Cafe BIG 2 High.png"
+              class="d-block w-100"
+              style="height: 54px; object-fit: cover"
+              alt="Thumb 1"
+            />
+          </div>
+
+          <div
+            class="flex-shrink-0 rounded overflow-hidden border border-2 border-secondary opacity-50"
+            style="
+              width: 18%;
+              min-width: 60px;
+              max-width: 100px;
+              cursor: pointer;
+            "
+            data-index="3"
+          >
+            <img
+              src="./images/Flower BIG - 02 High.png"
+              class="d-block w-100"
+              style="height: 54px; object-fit: cover"
+              alt="Thumb 1"
+            />
+          </div>
+
+          <div
+            class="flex-shrink-0 rounded overflow-hidden border border-2 border-secondary opacity-50"
+            style="
+              width: 18%;
+              min-width: 60px;
+              max-width: 100px;
+              cursor: pointer;
+            "
+            data-index="4"
+          >
+            <img
+              src="./images/Snowy Nights standard high 3 low.png"
+              class="d-block w-100"
+              style="height: 54px; object-fit: cover"
+              alt="Thumb 1"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Description -->
+    <section id="projects" class="py-5 bg-body-secondary">
+      <div class="px-md-0 justify-content-center">
+        <!-- TOP - Current Projects  -->
+        <div class="container px-md-0 m-0 h-100 mx-auto">
+          <div
+            class="bg-white mx-md-0 mx-auto border border-1 border-success rounded-2 shadow-sm"
+          >
+            <div class="row m-0 px-md-5 py-md-0 py-md-0 py-4">
+              <div class="col-md-8 col-12 pt-md-4 text-md-start text-center">
+                <h2 class="fw-semibold fs-1 mb-md-2 mt-md-3">
+                  Architectural Visualization
+                </h2>
+                <h4 class="fst-italic">Creating Immersive 3D Experiences</h4>
+              </div>
+            </div>
+
+            <div class="row px-md-5 py-md-3 pt-0 p-4 m-0">
+              <div class="col-md-8 col-12 mb-4 text-md-start text-center">
+                <p class="">
+                  This is a collection of my architectural visualization
+                  projects. Each project showcases my skills in 3D modeling,
+                  texturing, lighting, and rendering. I use industry-standard
+                  software like Blender, Maya, Substance Painter, and Photoshop
+                  to create photorealistic renders that bring architectural
+                  designs to life.
+                  <br />
+                  My work includes a variety of architectural styles, from
+                  modern urban scenes to cozy interior spaces. I pay close
+                  attention to detail and strive to create visually stunning
+                  renders that accurately represent the intended design.
+                </p>
+              </div>
+              <!-- Programs -->
+              <div class="col-md-4 col-12 mb-4">
+                <div class="ms-md-4 ms-0">
+                  <div class="mb-4">
+                    <h5 class="fs-5 mb-2">3D Modeling</h5>
+                    <ul class="list-unstyled ps-4">
+                      <li>Arnold & Blender</li>
+                    </ul>
+                  </div>
+                  <div class="mb-4">
+                    <h5 class="fs-5 mb-2">Texture</h5>
+                    <ul class="list-unstyled ps-4">
+                      <li>Substance Painter & Photoshop</li>
+                    </ul>
+                  </div>
+                  <div class="mb-4">
+                    <h5 class="fs-5 mb-2">Render Engine</h5>
+                    <ul class="list-unstyled ps-4">
+                      <li>Arnold & Blender</li>
+                    </ul>
+                  </div>
+                  <hr class="bg-success border-0 rounded" style="height: 2px" />
+                  <h6 class="fw-medium fs-6 mb-3 d-none">Software</h6>
+                  <!-- Software Icons -->
+                  <div class="gap-3 d-flex justify-content-between flex-wrap">
+                    <img
+                      src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/960px-Blender_logo_no_text.svg.png"
+                      alt="icon of blender 3D"
+                      height="50"
+                      width="auto"
+                      class="object-fit-contain"
+                    />
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNDXn3oWjjYsdSdW2R2DfsZcNl_2LN9wcRqg&s"
+                      alt="icon of Maya 3D"
+                      height="50"
+                      width="auto"
+                      class="object-fit-contain"
+                    />
+                    <img
+                      src="https://cdn.worldvectorlogo.com/logos/substance-painter.svg"
+                      alt="icon of Substance Painter"
+                      height="50"
+                      width="auto"
+                      class="object-fit-contain"
+                    />
+                    <img
+                      src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/960px-Adobe_Photoshop_CC_icon.svg.png"
+                      alt="icon of Adobe Photoshop"
+                      height="50"
+                      width="auto"
+                      class="object-fit-contain"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Back to Home -->
+    <div class="container text-center my-4">
+      <a href="./index.html" class="btn btn-outline-success">
+        ← Back to Home
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-3 bg-dark text-white">
+      <p class="mb-0">&copy;2026 My website</p>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      const carousel = document.getElementById("mainCarousel");
+      const bsCarousel = new bootstrap.Carousel(carousel, { ride: false });
+      const thumbs = document.querySelectorAll("#thumbStrip > div");
+
+      function setActiveThumb(index) {
+        thumbs.forEach((t) => {
+          t.classList.remove("border-white", "opacity-100");
+          t.classList.add("border-secondary", "opacity-50");
+        });
+        const active = document.querySelector(
+          `#thumbStrip > div[data-index="${index}"]`,
+        );
+        if (active) {
+          active.classList.remove("border-secondary", "opacity-50");
+          active.classList.add("border-white", "opacity-100");
+        }
+      }
+
+      // Initialise first thumb as active
+      setActiveThumb(0);
+
+      // Click thumbnail to jump to slide
+      thumbs.forEach((thumb) => {
+        thumb.addEventListener("click", () => {
+          bsCarousel.to(parseInt(thumb.dataset.index));
+        });
+      });
+
+      // Sync thumbnail on slide change
+      carousel.addEventListener("slid.bs.carousel", (e) => {
+        setActiveThumb(e.to);
+      });
+    </script>
+  </body>
+</html>

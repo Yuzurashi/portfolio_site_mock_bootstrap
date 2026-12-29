@@ -1,0 +1,515 @@
+<!-- Personal Website -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Website</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-body-secondary overflow-x-hidden">
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg bg-body-secondary py-1 shadow-sm border border-1 border-outline-success sticky-top"
+    >
+      <div class="container d-flex align-items-center my-auto">
+        <a
+          class="text-black text-decoration-none icon-link icon-link-hover link-success link-underline-success link-underline-opacity"
+          href="./index.html"
+        >
+          <img
+            src="./images/Catfish2_small.jpg"
+            alt=""
+            width="30"
+            height="30"
+            class="rounded-circle object-fit-cover me-2"
+          />
+
+          <p class="fs-6 mx-3 my-auto">Jeffrey Chong</p>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="./index.html" class="nav-link px-3">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#services" class="nav-link px-3">Work</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link px-3">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a href="./about.html" class="nav-link px-3">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link px-3">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+      id="home"
+      class="bg-dark text-white text-center py-5 object-fit-cover"
+      style="
+        background: url(./images/Free\ Fall\ Standard\ med\ high\ 2\ med.png)
+          no-repeat center center/cover;
+        height: 600px;
+      "
+    >
+      <div
+        class="container d-flex flex-column justify-content-center align-items-center h-100"
+      >
+        <h1 class="fw-semibold fs-1">Welcome to my Portfolio!</h1>
+        <h4 class="fst-italic mb-4">3D Artist & Web Developer</h4>
+        <p class="lead">My website built using HTML, CSS, and Bootstrap.</p>
+        <p class="bold">
+          This site has no funcitonality other than testing my skills.
+        </p>
+        <div class="">
+          <a href="#services" class="btn btn-outline-light btn-md mt-3"
+            >Lettuce Jump In</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Cards -->
+    <section id="services" class="pt-5 bg-body-secondary">
+      <div class="container text-center rounded px-md-0">
+        <h2 class="fw-bold myText mb-5 display-6">My Work</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <a href="./project.html" class="text-decoration-none">
+              <div class="card h-100 shadow-sm border-1 border-success">
+                <img
+                  src="./images/Chinese Festival small test 14_1.png"
+                  alt="3D model of a Chinese festival"
+                  height="250px"
+                  class="object-fit-cover card-img-top"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-semibold fs-4">Architecture</h5>
+                  <p class="lead mb-3">
+                    Professional, detailed, and modern designs
+                  </p>
+                  <div class="mt-auto">
+                    <div href="" class="btn btn-outline-success">
+                      Learn More
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <a href="./project.html" class="text-decoration-none">
+              <div class="card h-100 shadow-sm border-1 border-success">
+                <img
+                  src="./images/exia 001 Low.png"
+                  alt="3D model of a Gundam Exia"
+                  height="250px"
+                  class="object-fit-cover card-img-top"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-semibold fs-4">Modelling</h5>
+                  <p class="lead mb-3">
+                    Clean, efficient, modelling for all applications
+                  </p>
+                  <div class="mt-auto">
+                    <div href="" class="btn btn-outline-success">
+                      Learn More
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <a href="./project.html" class="text-decoration-none">
+              <div class="card h-100 shadow-sm border-1 border-success">
+                <img
+                  src="./images/Flower BIG - 02 High.png"
+                  alt="image of concept art"
+                  height="250px"
+                  class="object-fit-cover card-img-top"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-semibold fs-4">Concept Art</h5>
+                  <p class="lead mb-3">
+                    Stylised visuals focusing on design and storytelling
+                  </p>
+                  <div class="mt-auto">
+                    <div href="" class="btn btn-outline-success">
+                      Learn More
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <a href="./project.html" class="text-decoration-none">
+              <div class="card h-100 shadow-sm border-1 border-success">
+                <!-- small devices -->
+                <img
+                  src="./images/mewtwo render 1 med high.png"
+                  alt="image of real world injection"
+                  height="250px"
+                  class="object-fit-cover card-img-top d-md-none"
+                />
+                <!-- medium+ devices -->
+                <img
+                  src="./images/mewtwo render 1 med high_1.png"
+                  alt="image of real world injection"
+                  height="250px"
+                  class="object-fit-cover card-img-top d-none d-md-block"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-semibold fs-4">Real World</h5>
+                  <p class="lead mb-3">3D designs injected into reality</p>
+                  <div class="mt-auto">
+                    <div href="" class="btn btn-outline-success">
+                      Learn More
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  Projects -->
+    <section id="projects" class="py-5 bg-body-secondary">
+      <div class="px-md-0 justify-content-center">
+        <!-- TOP - Current Projects  -->
+        <div class="container px-md-0 m-0 h-100 mx-auto">
+          <div
+            class="row bg-white mx-md-0 mx-auto d-flex border border-1 border-success rounded-2 shadow-sm"
+          >
+            <!-- info -->
+            <div
+              class="col-md-6 col-12 my-auto px-md-5 py-md-0 p-4 order-md-2 text-center"
+            >
+              <h2 class="fw-semibold fs-1 m-0 p-0">Current Projects</h2>
+              <br />
+              <h4 class="fst-italic">3D VTuber Creation</h4>
+              <p class="">
+                Aquiring skills in 3D VTuber creation and rigging. <br />
+                VTuber (Virtual YouTuber) models are digital avatars used by
+                content creators to represent themselves on screen during live
+                streams, videos, and online appearances. Rather than showing
+                their real face, a creator performs through an animated
+                character that tracks and mirrors their facial expressions and
+                movements in real time.
+              </p>
+              <ul class="list-unstyled d-none">
+                <li class="">
+                  <a href="./error.html" class="btn btn-outline-success"
+                    >See More</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- image / video container -->
+            <div class="col-md-6 col-12 m-0 p-0 bg-body-secondary">
+              <!-- small screen -->
+              <video
+                autoplay
+                loop
+                muted
+                playsinline
+                width="100%"
+                class="figure-img m-0 p-0 img-fluid rounded-bottom-2 object-fit-cover w-100 d-md-none float-end"
+              >
+                <source
+                  src="./images/video_rig.mp4"
+                  alt="image of rigged movement"
+                  type="video/mp4"
+                  class="m-0 p-0"
+                />
+              </video>
+              <!-- medium+ screen -->
+              <video
+                autoplay
+                loop
+                muted
+                playsinline
+                width="100%"
+                class="figure-img m-0 p-0 img-fluid rounded-start-2 object-fit-cover h-100 d-none d-md-flex"
+              >
+                <source
+                  src="./images/video_rig.mp4"
+                  alt="image of rigged movement"
+                  type="video/mp4"
+                  class="m-0 p-0"
+                />
+              </video>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOTTOM - Past Projects -->
+        <div
+          class="container pt-5 px-md-0 m-0 h-100 mx-auto"
+          style="height: 400px"
+        >
+          <div
+            class="row bg-white mx-md-0 mx-auto border border-success rounded-2 shadow-sm"
+          >
+            <!-- info -->
+            <div class="col-md-6 col-12 my-auto px-md-5 p-4 text-center">
+              <h2 class="fw-semibold fs-1 m-0 p-0">Recent Work</h2>
+              <br />
+              <h4 class="fst-italic">Run For Money: Hunter VS Runner</h4>
+              <p>
+                3D modeller and animator for the game:
+                <br />
+                <strong>"Run For Money: Hunter VS Runner"</strong>. <br />
+                An action game released late Japan 2025 for the Nintendo Switch
+                and later for other platforms early 2026.
+                <br />
+                Roles include 3D modeling for game assets, character design,
+                texture creation, character animation as well as movie rendering
+                and special effects.
+              </p>
+              <!-- Buttons -->
+              <div
+                class="d-flex justify-content-center align-items-center gap-3 mt-4"
+              >
+                <a
+                  href="https://www.d3p.co.jp/tosochu/en/"
+                  class="btn btn-success w-50"
+                  >Learn More
+                </a>
+                <a
+                  href="https://store.steampowered.com/app/3649590/run_for_money_Hunter_vs_Runner_Which_side_will_you_win/"
+                  class="btn btn-light my-auto d-flex align-items-center w-50 justify-content-center border border-1 border-success"
+                  >Steam Page
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_icon_logo.svg/960px-Steam_icon_logo.svg.png?_=20220611141426"
+                    alt="Image of steam logo"
+                    class="ms-2"
+                    style="width: 20px; height: 20px"
+                  />
+                </a>
+              </div>
+            </div>
+            <!-- image container -->
+            <div class="col-md-6 col-12 p-0">
+              <img
+                src="./images/run_for_money_alice_small_2.png"
+                alt="image of run for money project"
+                class="object-fit-cover mx-auto figure-img m-0 p-0 rounded-end-2 img-fluid h-100"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-success text-white shadow">
+      <div class="text-center p-5 px-md-5">
+        <h2 class="fw-bold mb-3 display-6">About Me</h2>
+        <p class="px-md-5 lead">
+          Digital designer and Web Developerbased in Perth, Australia. I have a
+          passion for 3D design, Web Development, and love to create works of
+          <i>art</i>.
+          <br />
+          Experienced in 3D modeling, texturing, and animation, and I'm always
+          looking for new ways to push the boundaries of what's possible not
+          just with digital design, but also in web development. In my free
+          time, I enjoy exploring new software and techniques, as well as
+          sharing my work with others in the design community.
+          <br />
+        </p>
+        <p class="lead fst-italic">
+          Open to work opportunities in both the Digital Design and Web
+          Development.
+        </p>
+
+        <!-- Buttons -->
+        <div class="d-flex justify-content-center gap-3 mt-4">
+          <a href="./about.html" class="btn btn-outline-light">More About Me</a>
+          <a
+            href="https://www.linkedin.com/in/jeffrey-chong/"
+            class="btn btn-light my-auto d-flex align-items-center justify-content-center border border-1 border-success"
+            >Let's Connect
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/3840px-LinkedIn_icon.svg.png"
+              alt="Image of linkedin logo"
+              class="ms-2"
+              style="width: 20px; height: 20px"
+            />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-5 bg-body-secondary">
+      <div class="container container-sm rounded">
+        <h2 class="fw-bold text-center display-6 mb-5">Let's Connect!</h2>
+        <!-- Contact Form -->
+        <form
+          action=""
+          class="border bg-light p-4 col-12 col-lg-6 mx-auto rounded shadow border-1 border-success"
+        >
+          <div class="row g-3">
+            <div class="col-md-7 col-12 g-3">
+              <div class="col-12 mb-3">
+                <label class="form-label">Enter your name</label>
+                <input
+                  type="text"
+                  class="form-control border-1 border-success"
+                />
+              </div>
+              <div class="col-12 mb-3">
+                <label class="form-label">Enter your email</label>
+                <input
+                  type="email"
+                  class="form-control border-1 border-success"
+                />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Enter your message</label>
+                <textarea
+                  class="form-control border-1 border-success"
+                  rows="6"
+                  style="resize: none"
+                  placeholder="Email function doesn't work 🤗"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-success mt-4 shadow-sm w-100"
+              >
+                Send Message
+              </button>
+            </div>
+            <!-- Social Media Links -->
+            <div class="col-md-5 col-12 g-3">
+              <div class="col-12">
+                <h5 class="mt-md-0 mt-4 text-center form-label">Socials</h5>
+                <div class="gap-2 d-flex flex-column">
+                  <a
+                    href="https://www.linkedin.com/in/jeffrey-chong/"
+                    class="btn btn-outline-success"
+                  >
+                    <div class="row">
+                      <div
+                        class="col-md-5 col-6 d-flex m-0 p-0 my-auto justify-content-center"
+                      >
+                        <img
+                          src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/3840px-LinkedIn_icon.svg.png"
+                          alt="image of linkedin logo"
+                          height="20"
+                          width="20"
+                          class="align-item-center"
+                        />
+                      </div>
+                      <div class="col-md-7 col-6 d-flex">
+                        <p class="mb-0">Linkedin</p>
+                      </div>
+                    </div>
+                  </a>
+                  <a
+                    href="https://yuzurashi.artstation.com/"
+                    class="btn btn-outline-success"
+                  >
+                    <div class="row">
+                      <div
+                        class="col-md-5 col-6 d-flex m-0 p-0 my-auto justify-content-center"
+                      >
+                        <img
+                          src="https://www.svgrepo.com/show/341618/artstation.svg"
+                          alt="image of ArtStation logo"
+                          height="20"
+                          width="20"
+                          class="align-item-center"
+                        />
+                      </div>
+                      <div class="col-md-7 col-6 d-flex">
+                        <p class="mb-0">ArtStation</p>
+                      </div>
+                    </div>
+                  </a>
+                  <a href="./error.html" class="btn btn-outline-success">
+                    <div class="row">
+                      <div
+                        class="col-md-5 col-6 d-flex m-0 p-0 my-auto justify-content-center"
+                      >
+                        <img
+                          src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/X_icon.svg/960px-X_icon.svg.png"
+                          alt="image of X logo"
+                          height="20"
+                          width="20"
+                          class="align-item-center"
+                        />
+                      </div>
+                      <div class="col-md-7 col-6 d-flex">
+                        <p class="mb-0">X</p>
+                      </div>
+                    </div>
+                  </a>
+                  <a href="./error.html" class="btn btn-outline-success">
+                    <div class="row">
+                      <div
+                        class="col-md-5 col-6 d-flex m-0 p-0 my-auto justify-content-center"
+                      >
+                        <img
+                          src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/2023_Facebook_icon.svg/960px-2023_Facebook_icon.svg.png"
+                          alt="image of Facebook logo"
+                          height="20"
+                          width="20"
+                          class="align-item-center"
+                        />
+                      </div>
+                      <div class="col-md-7 col-6 d-flex">
+                        <p class="mb-0">Facebook</p>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-3 bg-dark text-white">
+      <p class="mb-0">&copy;2026 My website</p>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
