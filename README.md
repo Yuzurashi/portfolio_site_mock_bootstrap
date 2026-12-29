@@ -12,4 +12,4 @@ Developed a mock 3D design portfolio website to demonstrate front-end developmen
 
 ## 🥳 Website Link
 
-www.portfolio_site_mock_bootstrap.vercel.app
+https://portfoliositemockbootstrap.vercel.app/
